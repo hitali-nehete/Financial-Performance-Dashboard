@@ -14,7 +14,7 @@ This project is a Financial Performance Dashboard created using Microsoft Power 
 
 - **Financial performance analysis**
 - **Interactive dashboard visuals**
-- ** KPI cards**
+- **KPI cards**
 - **Charts and graphs**
 - **Easy-to-understand financial insights**
 
